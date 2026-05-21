@@ -1,5 +1,6 @@
+import Modal from './Modal'
 function App() {
-  return <div></div>
-}
+  return <div><Modal /></div>
+} 
 
 export default App;
