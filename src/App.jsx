@@ -1,5 +1,6 @@
+import ResponsiveCard from './ResponsiveCard'
 function App() {
-  return <div></div>
+  return <div><ResponsiveCard/></div>
 }
 
 export default App;
