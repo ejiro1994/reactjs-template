@@ -1,5 +1,6 @@
+import Sidebar from './Sidebar'
 function App() {
-  return <div></div>
+  return <div><Sidebar/></div>
 }
 
 export default App;
